@@ -1,0 +1,21 @@
+# Python 3.11. On Apple Silicon install numba/llvmlite from conda-forge first if pip fails to build them.
+numpy==1.26.4
+scipy==1.13.1
+pandas==3.0.6
+scikit-learn==1.9.1
+matplotlib==3.11.2
+plotly==7.1.0
+requests==2.34.2
+torch==2.2.2
+transformers==4.57.6
+sentence-transformers==3.3.1
+safetensors==0.8.0
+umap-learn==0.5.12
+hdbscan==0.8.44
+numba==0.61.0
+llvmlite==0.44.0
+bertopic==0.16.4
+gensim==4.3.3
+spacy==3.7.5
+ipykernel
+# then: python -m spacy download en_core_web_sm
