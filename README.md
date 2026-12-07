@@ -128,22 +128,6 @@ The topic names are my own labels, based on each topic's words and typical paten
 
 The coherence gap between BERTopic and LDA is small on one of the scores, so the comparison also relies on reading the topics.
 
-## Repository structure
-
-```
-├── notebooks/
-│   ├── 01_patent_extraction.ipynb      # EPAB search, OPS download, GenAI filter
-│   ├── 02_bertopic_preprocessing.ipynb # why the earlier BERTopic failed, 5 setups compared
-│   ├── 03_bertopic_analysis.ipynb      # final 20 themes, trends, applicants, countries
-│   └── 04_lda_and_comparison.ipynb     # LDA with its own preprocessing vs BERTopic
-├── query/                  # the EPAB search query
-├── epab_lists/             # EPAB search results (publication numbers)
-├── docs/query_design.md    # how the query was built
-├── figures/                # charts used in this README
-├── outputs/                # topic tables, trends and model comparison
-├── requirements.txt        # Python packages and versions
-└── README.md
-```
 
 ## How to run it
 
